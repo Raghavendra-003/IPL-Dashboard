@@ -1,0 +1,36 @@
+.match-card {
+  background-color: #1f2833;
+  border-radius: 8px;
+  padding: 10px;
+  width: 200px;
+  text-align: center;
+  list-style-type: none;
+  margin: 10px;
+}
+
+.match-card-logo {
+  width: 100%;
+  height: auto;
+}
+
+.match-card-team {
+  font-size: 16px;
+  margin: 8px 0 4px;
+}
+
+.match-card-result {
+  margin: 4px 0;
+}
+
+.match-card-status {
+  font-weight: bold;
+  margin: 4px 0;
+}
+
+.won {
+  color: green;
+}
+
+.lost {
+  color: red;
+}

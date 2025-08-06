@@ -1,0 +1,27 @@
+.latest-match-container {
+  display: flex;
+  flex-direction: column;
+  background-color: #1f2833;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.latest-match-details {
+  margin-bottom: 10px;
+}
+
+.latest-match-details p {
+  margin: 4px 0;
+}
+
+.latest-match-logo {
+  width: 100%;
+  max-width: 400px;
+  align-self: center;
+  margin-bottom: 10px;
+}
+
+.additional-details p {
+  margin: 4px 0;
+}

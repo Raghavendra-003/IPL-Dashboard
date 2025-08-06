@@ -1,0 +1,28 @@
+.team-card-link {
+  text-decoration: none;
+}
+
+.team-card {
+  background-color: #1f2833;
+  border-radius: 8px;
+  padding: 10px;
+  width: 150px;
+  text-align: center;
+  list-style: none;
+  transition: transform 0.2s;
+}
+
+.team-card:hover {
+  transform: scale(1.05);
+}
+
+.team-logo {
+  width: 100%;
+  height: auto;
+}
+
+.team-name {
+  margin-top: 8px;
+  font-size: 16px;
+  color: white;
+}
